@@ -6,7 +6,7 @@ Bibliographic data (titles, authors, venues) stay in the original language.
 """
 
 ME = "Torsten Kai Jachmann"
-EMAIL = "jachmann@uni-saarland.de"
+EMAIL = "torsten.jachmann@uni-saarland.de"
 EMAIL_PRIVATE = "tkjachmann@gmail.com"
 
 # ---------------------------------------------------------------------------
